@@ -6,3 +6,22 @@ Our goal is to provide clear, reliable guidance to teams with limited technical 
 To keep our support accessible at little to no cost, we collaborate with organizations primarily via email and scheduled virtual meetings. To protect the integrity of your systems, networks, and accounts—and to minimize liability—NeighborhoodNerd21 adheres to a strict "no remote access" policy. We empower your team through expert advice and step-by-step guidance rather than taking direct control of your environment.
 
 If you have a staff member who is capable of handling technical tasks, but your organization lacks the budget for a full IT department, NeighborhoodNerd21 can bridge that gap. We recognize that daily operations often leave little room for proactive IT management. Because consistent administration and monitoring are essential to keeping any organization running securely, we are here to support your internal point of contact and ensure nothing gets overlooked.
+
+For a basic IT workflow, we recommend the following steps:
+
+- Assign Ownership: Designate one or two team members as Technology Officers to oversee IT decisions and support. 
+- Inventory Hardware & Software: Catalog all physical IT assets (PCs, laptops, printers, servers, monitors, tablets) alongside active software licenses, cloud subscriptions, and domain accounts. 
+- Assess Asset Health: Evaluate all hardware for physical condition, security patch status, end-of-life dates, and needed upgrades or repairs. 
+- Audit Workflows & Needs: Review how your team actually uses technology to identify bottlenecks, redundant tools, or unmet operational needs. 
+- Identify Compliance Requirements: Determine which legal, industry, or grant-mandated regulations apply to your data (e.g., HIPAA, PCI-DSS, GDPR) and map out required safeguards. 
+- Remediate & Streamline: Address security vulnerabilities, retire outdated equipment, consolidate overlapping software, and standardize your setups. 
+- Establish Policies & Documentation: Protect the organization with clear acceptable-use policies, onboarding/offboarding checklists, and an easily accessible central knowledge base. 
+
+We also recommend working on the following:
+
+- Implement Core Security Controls: Policies alone won't stop an attack. Include a step to enforce Multi-Factor Authentication (MFA) across all accounts, set up a centralized password manager, and configure automatic operating system and software updates. 
+- Establish a Backup and Recovery Plan: Explicitly add a step to verify that critical data is backed up automatically using the 3-2-1 rule (3 copies of data, on 2 different media types, with 1 copy stored off-site/in the cloud)—and test restoring from those backups regularly.
+- Standardize Onboarding and Offboarding: Create a repeatable checklist for granting access when someone joins and immediately revoking access (email, cloud drives, physical keys) when someone leaves or changes roles. 
+- Create a Basic Incident Response Plan: Outline a simple "break-glass" guide detailing who to call, what accounts to lock down, and how to communicate if a laptop is stolen, an account is compromised, or ransomware hits.
+
+
