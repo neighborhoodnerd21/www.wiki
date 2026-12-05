@@ -7,6 +7,8 @@ To keep our support accessible at little to no cost, we collaborate with organiz
 
 If you have a staff member who is capable of handling technical tasks, but your organization lacks the budget for a full IT department, NeighborhoodNerd21 can bridge that gap. We recognize that daily operations often leave little room for proactive IT management. Because consistent administration and monitoring are essential to keeping any organization running securely, we are here to support your internal point of contact and ensure nothing gets overlooked.
 
+## Start Focusing on IT
+
 For a basic IT workflow, we recommend the following steps:
 
 - Assign Ownership: Designate one or two team members as Technology Officers to oversee IT decisions and support. 
@@ -24,4 +26,9 @@ We also recommend working on the following:
 - Standardize Onboarding and Offboarding: Create a repeatable checklist for granting access when someone joins and immediately revoking access (email, cloud drives, physical keys) when someone leaves or changes roles. 
 - Create a Basic Incident Response Plan: Outline a simple "break-glass" guide detailing who to call, what accounts to lock down, and how to communicate if a laptop is stolen, an account is compromised, or ransomware hits.
 
+## What NN21 Can Do
+
+If you read the previous section and were overwhelmed or it all seemed like a foreign language, don't be embarrassed. It can be daunting and we understand. NN21 is working through real world examples of this action plan and actively developing our own "Accidental IT" solutions. There is no "one size fits all" system. By incorporating openness into this process using free and open collaboration, we can build and share solutions. 
+
+What we offer are shared solutions. We are not IT Consultants, we are Open IT Collaborators. 
 
