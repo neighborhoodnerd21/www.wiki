@@ -9,8 +9,6 @@ If you have a staff member who is capable of handling technical tasks, but your 
 
 ## Start Focusing on IT
 
-***Accidental IT***: A technically capable staff member or volunteer who informally assumes responsibility for an organization’s technology simply because they are the go-to person for solving day-to-day tech problems.
-
 For a basic IT workflow, we recommend the following steps:
 
 - Assign Ownership: Designate one or two team members as Technology Officers to oversee IT decisions and support. 
@@ -31,6 +29,8 @@ We also recommend working on the following:
 ## What NN21 Can Do
 
 If you read the previous section and were overwhelmed or it all seemed like a foreign language, don't be embarrassed. It can be daunting and we understand. NN21 is working through real world examples of this action plan and actively developing our own "Accidental IT" solutions. There is no "one size fits all" system. By incorporating openness into this process using free and open collaboration, we can build and share solutions. 
+
+***Accidental IT***: A technically capable staff member or volunteer who informally assumes responsibility for an organization’s technology simply because they are the go-to person for solving day-to-day tech problems.
 
 What we offer are shared solutions. We are not IT Consultants, we are Open IT Collaborators. 
 
