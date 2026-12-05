@@ -9,6 +9,8 @@ If you have a staff member who is capable of handling technical tasks, but your 
 
 ## Start Focusing on IT
 
+***Accidental IT***: A technically capable staff member or volunteer who informally assumes responsibility for an organization’s technology simply because they are the go-to person for solving day-to-day tech problems.
+
 For a basic IT workflow, we recommend the following steps:
 
 - Assign Ownership: Designate one or two team members as Technology Officers to oversee IT decisions and support. 
