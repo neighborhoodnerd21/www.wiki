@@ -1,1 +1,0 @@
-Our mission is to foster transparency and collaboration between organizations, while providing low- or no-cost assistance and training to non-profits and small businesses. By doing so, we can actively reduce barriers between the people trying to make a difference and the tools they need to succeed.
