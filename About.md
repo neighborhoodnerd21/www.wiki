@@ -7,3 +7,8 @@ NeighborhoodNerd21 acts only as a centralized point of contact to allow organiza
 ## Mission
 
 Our mission is to foster transparency and collaboration between organizations, while providing low- or no-cost assistance and training to non-profits and small businesses. By doing so, we can actively reduce barriers between the people trying to make a difference and the tools they need to succeed.
+
+## Vision
+
+We hope to grow into a network of other like-minded nerds with a vision to change the way today's tech world works by applying some of the same philosophy and concepts used in Open Source Software.
+
