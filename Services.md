@@ -1,13 +1,10 @@
-## How we can help
+## Why IT Matters
 
-We are actively tailoring our services to best meet the needs of small businesses and nonprofits.
-Our goal is to provide clear, reliable guidance to teams with limited technical experience—helping them solve problems safely without getting lost or exposed to security risks while searching for answers online.
 
-To keep our support accessible at little to no cost, we collaborate with organizations primarily via email and scheduled virtual meetings. To protect the integrity of your systems, networks, and accounts—and to minimize liability—NeighborhoodNerd21 adheres to a strict "no remote access" policy. We empower your team through expert advice and step-by-step guidance rather than taking direct control of your environment.
+
+## Where to Start
 
 If you have a staff member who is capable of handling technical tasks, but your organization lacks the budget for a full IT department, NeighborhoodNerd21 can bridge that gap. We recognize that daily operations often leave little room for proactive IT management. Because consistent administration and monitoring are essential to keeping any organization running securely, we are here to support your internal point of contact and ensure nothing gets overlooked.
-
-## Start Focusing on IT
 
 For a basic IT workflow, we recommend the following steps:
 
@@ -31,6 +28,11 @@ We also recommend working on the following:
 If you read the previous section and were overwhelmed or it all seemed like a foreign language, don't be embarrassed. It can be daunting and we understand. NN21 is working through real world examples of this action plan and actively developing our own "Accidental IT" solutions. There is no "one size fits all" system. By incorporating openness into this process using free and open collaboration, we can build and share solutions. 
 
 ***Accidental IT***: A technically capable staff member or volunteer who informally assumes responsibility for an organization’s technology simply because they are the go-to person for solving day-to-day tech problems.
+
+We are actively tailoring our services to best meet the needs of small businesses and nonprofits.
+Our goal is to provide clear, reliable guidance to teams with limited technical experience—helping them solve problems safely without getting lost or exposed to security risks while searching for answers online.
+
+To keep our support accessible at little to no cost, we collaborate with organizations primarily via email and scheduled virtual meetings. To protect the integrity of your systems, networks, and accounts—and to minimize liability—NeighborhoodNerd21 adheres to a strict "no remote access" policy. We empower your team through expert advice and step-by-step guidance rather than taking direct control of your environment.
 
 What we offer are shared solutions. We are not IT Consultants, we are Open IT Collaborators. 
 
