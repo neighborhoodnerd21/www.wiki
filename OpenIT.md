@@ -1,6 +1,17 @@
 ## Why IT Matters
 
+Non-profits run on missions, not machines. Yet every mission now depends on technology. Donor records, grant applications, email, payments, volunteer schedules, and the personal information of the people you serve all live in digital systems. When those systems fail or are compromised, your work stops, and trust can be hard to win back.
 
+Small organizations are especially exposed. Tight budgets, stretched staff, and rotating volunteers mean IT is often handled informally, if at all.
+
+Common risks include:
+
+- Security and privacy: Unpatched devices, weak passwords, and shared accounts make you an easy target, and the people whose data you hold bear the consequences. 
+- Lost time and money: Aging equipment, duplicate tools, and forgotten subscriptions quietly drain resources meant for your mission. 
+- Compliance and funding: Funders, insurers, and regulators increasingly expect sound data practices. 
+- Continuity: When the one person who understands your systems leave, their knowledge leaves with them.
+
+The good news is that managing technology well doesn't require a large budget. You need clear ownership, a basic plan, and someone to turn to when questions come up.
 
 ## Where to Start
 
