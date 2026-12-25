@@ -15,6 +15,9 @@ The good news is that managing technology well doesn't require a large budget. Y
 
 ## Where to Start
 
+Open IT is not a traditional consultation or subscribed support system. Open IT model for providing assistance to organizations that have found IT to be a missing critical piece of their team. By building a community of individuals who are either passionate about technology or have valuable experience with working in the field, and opening up access to that community for organ for effectively creating and implementing a solid IT workflow into existing infrastructure. Open IT provides guidance during a process of assess, educate, collaborate and empower.
+
+
 ***Accidental IT***: A technically capable staff member or volunteer who informally assumes responsibility for an organization’s technology simply because they are the go-to person for solving day-to-day tech problems.
 
 If you have a staff member who is capable of handling technical tasks, but your organization lacks the budget for a full IT department, NeighborhoodNerd21 can bridge that gap. We recognize that daily operations often leave little room for proactive IT management. Because consistent administration and monitoring are essential to keeping any organization running securely, we are here to support your internal point of contact and ensure nothing gets overlooked.
